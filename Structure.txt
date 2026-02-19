@@ -1,0 +1,52 @@
+This is my main nav
+
+Home
+About
+  └─ History & Mission
+Academics
+Apply Online
+News & Events
+Gallery
+Contact
+
+And this is what every page will hold
+NAVBAR
+│
+├── Home
+│    └─ Hero section
+│    └─ Welcome message (from Home.txt)
+│    └─ CTA: Apply Online
+│    └─ Latest News preview
+│    └─ Upcoming Events preview
+│
+├── About
+│    └─ About Us (About_Us_.txt)
+│    └─ History of the School (History_of_the_School_.txt)
+│    └─ Who We Are / Mission & Vision (WHO_WE_ARE_.txt + Vision_and_Mission_.txt)
+│
+├── Academics
+│    └─ Academics Overview (Academics_.txt)
+│    └─ Courses & Trades (COURSESTRADES_.txt)
+│    └─ ICT Labs (ICT_Labs_.txt)
+│
+├── Apply Online
+│    └─ Step 1: Student Info
+│    └─ Step 2: Parent/Guardian Info
+│    └─ Step 3: Document Upload
+│    └─ Step 4: Payment via MoMo
+│
+├── News & Events
+│    ├─ News List
+│    │    └─ Individual News (/news/:slug)
+│    │         └─ Title, Date, Content, Images, Links
+│    └─ Events List
+│         └─ Individual Event (/events/:slug)
+│              └─ Title, Date, Location, Description
+│
+├── Gallery
+│    └─ Photo Albums (Gallery_.txt)
+│    └─ Icons / Alternative Gallery (Gallery_icon_.txt, Gallery_alt_.txt)
+│
+└── Contact
+     └─ Contact Form (Contact_.txt)
+     └─ Map / Address / Phone / Email
